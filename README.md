@@ -1,160 +1,89 @@
 <div align="center">
+  <img width="100%" alt="WinD — Developer Portfolio" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,55:0C2842,100:0369A1&amp;height=210&amp;section=header&amp;text=WinD%20%2F%2F%20Thai%20Duong&amp;fontSize=43&amp;fontColor=E6EDF3&amp;fontAlignY=38&amp;desc=Mobile%20Development%20%7C%20Game%20Development%20%7C%20Software%20Engineering&amp;descSize=15&amp;descAlignY=60" />
+  <img alt="Developer interests" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3000&amp;pause=1200&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Flutter+%2F+Dart+Developer;Unity+%2F+C%23+Game+Developer;Building+Reliable+Software;Always+Learning.+Always+Building." />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:7C3AED&height=220&section=header&text=Hi,%20I'm%20WinD%20(Thai%20Duong)&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20•%20Mobile%20Engineer%20•%20Software%20Engineering%20Student&descAlignY=58&descSize=17" />
+  <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2800&pause=900&color=00C2FF&center=true&vCenter=true&width=700&lines=Flutter+Developer;Mobile+Engineer;Clean+Code+Enthusiast;Backend+Learner;Always+Building+Something+New" />
-
-<br/><br/>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd1e9-2647-4e74-9d4c-36339d330fd1.gif" width="700" />
-
+  <a href="https://github.com/iamwind-dev"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=58A6FF" /></a>
+  <a href="mailto:duongdinh3067@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&amp;logo=gmail&amp;logoColor=58A6FF" /></a>
+  <img alt="Location: Vietnam" src="https://img.shields.io/badge/Vietnam-0D1117?style=for-the-badge&amp;logoColor=58A6FF" />
 </div>
 
----
+## `01 /` About Me
 
-# 🧑‍💻 About Me
+I'm a Software Engineering student at **Vietnam–Korea University of Information and Communication Technology (VKU)**, with a primary focus on mobile development using Flutter and Dart. I also build game projects with Unity and C#, and explore backend engineering and applied AI through hands-on projects.
 
-<img align="right" alt="Coding Animation" width="360" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
+```yaml
+name: WinD (Thai Duong)
+focus:
+  - Mobile Development
+  - Game Development
+interests:
+  - Software Architecture
+  - Backend Engineering
+  - Applied AI
+  - Clean Code
+mindset: Learn. Build. Iterate.
+```
 
-- 🎓 Software Engineering Student at VKU  
-- 📱 Passionate about Flutter & Cross-Platform Development  
-- 🔥 Interested in scalable architectures and clean code  
-- 🤖 Exploring AI topics through academic projects and coursework  
-- 🌱 Currently learning Backend Engineering & System Design  
-- 🛠 Prefer hands-on learning through real projects  
-- ⚡ I enjoy turning ideas into real mobile applications  
-
-<br clear="right"/>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-8c7e2f78-c0c5-4f62-b21b-fc20d04e5e87.gif" width="900" />
-</div>
-
-# ⚡ Tech Stack
+## `02 /` Technical Stack
 
 <div align="center">
 
-## 📱 Mobile Development
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase" />
-
-<br/><br/>
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![BLoC](https://img.shields.io/badge/BLoC-2196F3?style=for-the-badge)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+| Domain | Technologies |
+| :--- | :--- |
+| **Mobile Development** | <img alt="Flutter, Dart, Firebase" src="https://skillicons.dev/icons?i=flutter,dart,firebase&amp;theme=dark" /> |
+| **Game Development** | <img alt="Unity, C#" src="https://skillicons.dev/icons?i=unity,cs&amp;theme=dark" /> |
+| **Backend & APIs** | <img alt="Node.js, TypeScript, Express" src="https://skillicons.dev/icons?i=nodejs,ts,express&amp;theme=dark" /> |
+| **Databases & Cloud** | <img alt="PostgreSQL, MongoDB, Supabase" src="https://skillicons.dev/icons?i=postgres,mongodb,supabase&amp;theme=dark" /> |
+| **Development Tools** | <img alt="Git, GitHub, Docker, Figma, VS Code" src="https://skillicons.dev/icons?i=git,github,docker,figma,vscode&amp;theme=dark" /> |
 
 </div>
 
----
+## `03 /` Areas of Focus
+
+| Mobile Engineering | Game Development |
+| :--- | :--- |
+| Flutter & Dart | Unity & C# |
+| BLoC & state management | Gameplay mechanics & game logic |
+| Clean Architecture | Game UI & player interaction |
+| API & Firebase integration | Mobile game development |
+
+I'm also expanding my knowledge of REST APIs, database design, system design, and AI integration.
+
+## `04 /` Current Goals
+
+- Build polished, maintainable cross-platform mobile applications.
+- Develop playable Unity games and improve my understanding of gameplay systems.
+- Strengthen backend integration and software architecture skills.
+- Explore practical AI applications and AI-assisted development workflows.
+- Keep learning through real projects and continuous iteration.
+
+## `05 /` GitHub Activity
 
 <div align="center">
-
-## 💻 Backend & Tools
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,typescript,git,github,figma,vscode" />
-
-<br/><br/>
-
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-black?style=for-the-badge&logo=figma)
-
+  <img width="74%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=iamwind-dev&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=38BDF8&amp;fire=38BDF8&amp;currStreakLabel=58A6FF" />
+  <br/><br/>
+  <img width="100%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=iamwind-dev&amp;bg_color=0D1117&amp;color=58A6FF&amp;line=38BDF8&amp;point=E6EDF3&amp;area=true&amp;area_color=0369A1&amp;hide_border=true" />
 </div>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-8c7e2f78-c0c5-4f62-b21b-fc20d04e5e87.gif" width="900" />
-</div>
+<!-- Requires an existing GitHub Actions workflow that generates output/snake.svg. -->
+<details>
+  <summary><b>Contribution Snake</b></summary>
+  <br/>
+  <div align="center">
+    <img width="100%" alt="GitHub contribution snake" src="https://raw.githubusercontent.com/iamwind-dev/iamwind-dev/output/snake.svg" />
+  </div>
+</details>
 
-# 🌱 Currently Learning
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2500&pause=700&color=38BDF8&center=true&vCenter=true&width=700&lines=Backend+Engineering;System+Design;RESTful+API;Clean+Architecture;Database+Design;Real-world+Mobile+Projects" />
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,typescript,mongodb,postgresql,docker" />
-
-</div>
-
----
-
-# 🎯 Current Goals
+## `06 /` Connect
 
 <div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=Improve+app+development+skills;Learn+backend+integration+for+mobile+apps;Complete+academic+projects+effectively;Build+stronger+practical+programming+experience" />
-
-</div>
-
-- 🚀 Improve app development skills  
-- 🔗 Learn backend integration for mobile apps  
-- 📚 Complete academic projects effectively  
-- 💪 Build stronger practical programming experience  
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-8c7e2f78-c0c5-4f62-b21b-fc20d04e5e87.gif" width="900" />
-</div>
-
-# 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=iamwind-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=iamwind-dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&margin-h=5" alt="GitHub Trophy" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iamwind-dev&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/iamwind-dev/iamwind-dev/output/snake.svg" alt="Snake animation" />
-
-</div>
-
----
-
-# 🌐 Connect With Me
-
-<div align="center">
-
-<a href="mailto:duongdinh3067@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://github.com/iamwind-dev">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/212284103-8fdcff97-86ad-4a8f-9138-5e7c2f9c98b4.gif" width="700" />
-
-### 💙 Thanks for visiting my profile
-
-<img src="https://komarev.com/ghpvc/?username=iamwind-dev&label=Profile%20Views&color=0e75b6&style=flat" />
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:00C2FF&height=160&section=footer&animation=fadeIn" />
-
+  <a href="mailto:duongdinh3067@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email%20Me-0D1117?style=for-the-badge&amp;logo=gmail&amp;logoColor=38BDF8" /></a>
+  <a href="https://github.com/iamwind-dev"><img alt="Explore my repositories" src="https://img.shields.io/badge/Explore%20Repositories-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" /></a>
+  <br/><br/>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=iamwind-dev&amp;label=Profile%20Views&amp;color=0369A1&amp;style=flat-square" />
+  <br/><br/>
+  <sub><code>Keep learning. Keep building.</code></sub>
+  <img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0369A1,55:0C2842,100:0D1117&amp;height=110&amp;section=footer" />
 </div>
