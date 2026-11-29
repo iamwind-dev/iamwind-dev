@@ -64,8 +64,11 @@ I'm also expanding my knowledge of REST APIs, database design, system design, an
 <div align="center">
   <img width="74%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=iamwind-dev&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=38BDF8&amp;fire=38BDF8&amp;currStreakLabel=58A6FF" />
   <br/><br/>
-  <img width="100%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=iamwind-dev&amp;bg_color=0D1117&amp;color=58A6FF&amp;line=38BDF8&amp;point=E6EDF3&amp;area=true&amp;area_color=0369A1&amp;hide_border=true" />
-</div>
+  <img
+  width="100%"
+  alt="GitHub Activity Graph"
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=iamwind-dev&bg_color=0D1117&color=58A6FF&line=38BDF8&point=E6EDF3&area=true&area_color=0369A1&hide_border=true"
+/>
 
 <!-- Requires an existing GitHub Actions workflow that generates output/snake.svg. -->
 <details>
