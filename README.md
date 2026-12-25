@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/search?q=author%3Aiamwind-dev%20is%3Apr%20is%3Apublic&amp;type=pullrequests" title="See my public pull requests"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 388 Commits, 62 PRs, 0 Issues, 3 Stars, 55 Repos" title="See my public pull requests"></picture></a>
-  <a href="https://github.com/iamwind-dev?tab=repositories" title="Dart 25.1%, Python 19.6%, C++ 14.1%, JavaScript 11.3%, HTML 6.7%, Jupyter Notebook 4.4%, CSS 3.6%, Java 2.9%, TypeScript 2.0%, ShaderLab 1.8%, Kotlin 1.7%, C# 1.6%, and 18 more"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Dart 25%, Python 20%, C++ 14%, JavaScript 11%, HTML 7%, Other 23%" title="Dart 25.1%, Python 19.6%, C++ 14.1%, JavaScript 11.3%, HTML 6.7%, Jupyter Notebook 4.4%, CSS 3.6%, Java 2.9%, TypeScript 2.0%, ShaderLab 1.8%, Kotlin 1.7%, C# 1.6%, and 18 more"></picture></a>
+  <a href="https://github.com/search?q=author%3Aiamwind-dev%20is%3Apr%20is%3Apublic&amp;type=pullrequests" title="See my public pull requests"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 389 Commits, 62 PRs, 0 Issues, 3 Stars, 55 Repos" title="See my public pull requests"></picture></a>
+  <a href="https://github.com/iamwind-dev?tab=repositories" title="Dart 25.0%, Python 19.6%, C++ 14.0%, JavaScript 11.5%, HTML 6.7%, Jupyter Notebook 4.4%, CSS 3.6%, Java 2.9%, TypeScript 2.0%, ShaderLab 1.8%, Kotlin 1.7%, C# 1.6%, and 18 more"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Dart 25%, Python 20%, C++ 14%, JavaScript 12%, HTML 7%, Other 23%" title="Dart 25.0%, Python 19.6%, C++ 14.0%, JavaScript 11.5%, HTML 6.7%, Jupyter Notebook 4.4%, CSS 3.6%, Java 2.9%, TypeScript 2.0%, ShaderLab 1.8%, Kotlin 1.7%, C# 1.6%, and 18 more"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/iamwind-dev?tab=overview&amp;from=2026-08-01&amp;to=2026-08-31" title="See the month of my longest streak"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="557 contributions in the last year. Current streak: 1 day. Longest streak: 5 days (Aug 17 - Aug 21, 2026)" title="See the month of my longest streak"></picture></a>
+  <a href="https://github.com/iamwind-dev?tab=overview&amp;from=2026-05-01&amp;to=2026-05-31" title="See the month of my longest streak"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="558 contributions in the last year. Current streak: 2 days. Longest streak: 6 days (May 19 - May 24, 2026)" title="See the month of my longest streak"></picture></a>
 </p>
 
 <p align="center">
