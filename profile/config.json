@@ -1,0 +1,89 @@
+{
+  "username": "iamwind-dev",
+  "name": "WIND",
+  "role": "Software Engineering student building Flutter apps and Unity games",
+  "location": "Vietnam",
+  "photo": {
+    "file": "photo.jpg",
+    "crop": { "x": 0.16, "y": 0.1, "size": 0.62 },
+    "outline": [
+      [0.3, 0.83], [0.385, 0.735], [0.38, 0.67], [0.335, 0.6], [0.3, 0.5], [0.278, 0.43], [0.25, 0.37], [0.243, 0.29],
+      [0.27, 0.22], [0.33, 0.168], [0.4, 0.143], [0.45, 0.12], [0.54, 0.132], [0.62, 0.175], [0.68, 0.24], [0.7, 0.33],
+      [0.688, 0.42], [0.665, 0.5], [0.645, 0.545], [0.615, 0.575], [0.61, 0.69], [0.66, 0.73], [0.8, 0.79], [0.88, 0.83]
+    ]
+  },
+  "about": [
+    { "date": "today", "message": "Building cross-platform Flutter apps and Unity games" },
+    { "date": "this week", "message": "Learning system design, backend integration and applied AI" },
+    { "date": "Apr 2026", "message": "Pushed DNGo: a food market app, a stall manager and a chatbot API" },
+    { "date": "2023", "message": "Started on GitHub with C++, Java and HTML" }
+  ],
+  "stack": [
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Unity", "icon": "unity" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Express", "icon": "express" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "VS Code", "icon": "vscode" }
+  ],
+  "projects": [
+    {
+      "name": "DNGo",
+      "url": "https://github.com/iamwind-dev/DNGo",
+      "description": "Flutter app for browsing dishes and ordering ingredients from market stalls.",
+      "language": "Dart",
+      "tags": ["flutter", "bloc", "dio"]
+    },
+    {
+      "name": "DNGo_market_app",
+      "url": "https://github.com/iamwind-dev/DNGo_market_app",
+      "description": "Market management app for vendors, stall maps and tax collection.",
+      "language": "Dart",
+      "tags": ["flutter", "management"]
+    },
+    {
+      "name": "LLMDNGo",
+      "url": "https://github.com/iamwind-dev/LLMDNGo",
+      "description": "Food chatbot API that suggests dishes, menus and stalls with Qwen2.5 and RAG.",
+      "language": "Python",
+      "tags": ["fastapi", "rag", "faiss"]
+    },
+    {
+      "name": "t_app_BE",
+      "url": "https://github.com/iamwind-dev/t_app_BE",
+      "description": "Backend for a Threads-like social app with JWT auth and realtime events.",
+      "language": "TypeScript",
+      "tags": ["nestjs", "prisma", "socket.io"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/iamwind-dev", "tip": "Follow me on GitHub" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/winduong0603", "tip": "Connect on LinkedIn: winduong0603" },
+    { "name": "Facebook", "icon": "facebook", "url": "https://www.facebook.com/win.d63", "tip": "Find me on Facebook: win.d63" },
+    { "name": "Email", "icon": "gmail", "url": "mailto:duongdinh3067@gmail.com", "tip": "Send me an email" },
+    { "name": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/__win.d", "tip": "Follow @__win.d on Instagram" },
+    { "name": "Threads", "icon": "threads", "url": "https://www.threads.com/@__win.d", "tip": "Follow @__win.d on Threads" },
+    { "name": "TikTok", "icon": "tiktok", "url": "https://www.tiktok.com/@__win.d", "tip": "Follow @__win.d on TikTok" },
+    { "name": "X", "icon": "x", "url": "https://x.com/iawindd", "tip": "Follow @iawindd on X" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#F0F7FB", "border": "#CBDFEA", "text": "#07192B", "muted": "#4E6A7B",
+      "levels": ["#DCE9F1", "#A9D6EE", "#4FA9D8", "#0B74B8", "#07406E"]
+    },
+    "dark": {
+      "card": "#040B20", "border": "#14254A", "text": "#F0F6FF", "muted": "#94A9CE",
+      "levels": ["#0C1938", "#12336B", "#1655A0", "#1F80D6", "#58BBFA"]
+    }
+  }
+}
