@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iamwind-dev?tab=overview&amp;from=2026-05-01&amp;to=2026-05-31" title="See the month of my longest streak"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="534 contributions in the last year. Current streak: 1 day. Longest streak: 6 days (May 19 - May 24, 2026)" title="See the month of my longest streak"></picture></a>
+  <a href="https://github.com/iamwind-dev?tab=overview&amp;from=2026-05-01&amp;to=2026-05-31" title="See the month of my longest streak"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="534 contributions in the last year. Current streak: 0 days. Longest streak: 6 days (May 19 - May 24, 2026)" title="See the month of my longest streak"></picture></a>
 </p>
 
 <p align="center">
